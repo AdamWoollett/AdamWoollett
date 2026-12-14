@@ -95,9 +95,6 @@ Currently open to full-time Frontend and UI-focused roles.
 5. Test, refine, and polish the interface
 6. Deploy and iterate based on feedback
 
-## Certificates
-[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/4b727eb0-0220-4a7d-b68a-216152a78e9f)](https://www.boot.dev/certificates/4b727eb0-0220-4a7d-b68a-216152a78e9f)
-
 ### GitHub Stats
 
 <div align="center">
